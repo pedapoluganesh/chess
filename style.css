@@ -2,25 +2,23 @@
     border: 2px solid black;
     height: 825px;
     width: 700px;
-    
-   
+    flex-direction: column;
+   display:flex;
 }
 .child
 {
-    height: 100px;
-    border: 2px solid black;
-    width: 100%;
     display: flex;
-     
+     flex:1;
 }
 .subchild
 {
     
     border: 2px solid black;
-    height: 100px;
-    width:100%;
-    
-    
+
+    display: flex;
+    flex:1;
+    justify-content: center;
+    align-items: center;
 }
 .child:nth-child(odd) .subchild:nth-child(even),
 .child:nth-child(even) .subchild:nth-child(odd){
