@@ -1,0 +1,35 @@
+.container{
+    border: 2px solid black;
+    height: 825px;
+    width: 700px;
+    
+   
+}
+.child
+{
+    height: 100px;
+    border: 2px solid black;
+    width: 100%;
+    display: flex;
+     
+}
+.subchild
+{
+    
+    border: 2px solid black;
+    height: 100px;
+    width:100%;
+    
+    
+}
+.child:nth-child(odd) .subchild:nth-child(even),
+.child:nth-child(even) .subchild:nth-child(odd){
+    background-color:beige;
+}
+.child:nth-child(odd) .subchild:nth-child(odd),
+.child:nth-child(even) .subchild:nth-child(even){
+    background-color:white;
+}
+
+
+
